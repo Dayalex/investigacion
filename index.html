@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigacion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Inyección data base</h1>
+    <p>. Inyección en bases de datos (SQL Injection)
+
+Es una vulnerabilidad que ocurre cuando una aplicación construye consultas SQL usando datos que vienen directamente del usuario sin validarlos ni filtrarlos.
+
+ ¿Qué puede pasar?
+
+Un atacante puede modificar la consulta SQL.
+
+Puede leer, modificar o borrar datos.
+
+Incluso puede tomar control total de la base de datos.
+
+ ¿Cómo evitarlo?
+
+Usar consultas preparadas o sentencias parametrizadas.
+
+Validar y sanear la entrada del usuario.
+
+No concatenar strings directamente en la consulta SQL.</p>
+
+<h2> XSS Cross-Site Scripting</h2>
+<p>Es una vulnerabilidad que permite que un atacante inyecte código JavaScript malicioso dentro de una página web vista por otros usuarios.
+
+ ¿Qué puede pasar?
+
+Robo de cookies (incluyendo tokens de sesión).
+
+Suplantación de identidad.
+
+Modificación del contenido de la página para engañar al usuario.
+
+ ¿Cómo evitarlo?
+
+Escapar/encodear todo contenido que provenga del usuario antes de mostrarlo en HTML.
+
+Usar Content Security Policy (CSP).
+
+Validar la entrada del usuario.</p>
+
+<h3>Fallos de validación</h3>
+<p>¿Qué puede pasar?
+
+Inyección SQL, XSS, RCE, CSRF, etc.
+
+Errores lógicos en la app.
+
+Caídas del sistema o comportamiento inesperado.
+
+ ¿Cómo evitarlo?
+
+Validación del lado del cliente y del servidor.
+
+Uso de librerías de validación (Joi, Validator.js, Yup, etc.).
+
+Definir reglas claras: longitud, formato, tipo de dato, valores permitidos.</p>
+
+<h4>Manejo inseguro de sesiones</h4>
+<p>Se refiere a prácticas incorrectas o descuidadas en la administración de sesiones de usuarios.
+
+ ¿Qué puede pasar?
+
+Robo de sesiones (session hijacking).
+
+Secuestro de cuentas.
+
+Suplantación de usuario.
+
+Ejemplos de manejo inseguro:
+
+Enviar cookies sin cifrado.
+
+Cookies sin atributos HttpOnly, Secure, SameSite.
+
+IDs de sesión predecibles.
+
+No invalidar sesiones al cerrar sesión.
+
+ ¿Cómo evitarlo?
+
+Usar HTTPS siempre.
+
+Configurar cookies de sesión con:
+
+HttpOnly
+
+Secure
+
+SameSite=Strict
+
+Regenerar el ID de sesión después del login.
+
+Establecer expiración corta y rotación de tokens.</p>
+
+</body>
+</html>
